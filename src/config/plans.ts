@@ -1,0 +1,62 @@
+import { SubscriptionPlan } from "@/types";
+import type { PlanConfig } from "@/types";
+
+export const PLANS: PlanConfig[] = [
+  {
+    id: SubscriptionPlan.Free,
+    name: "Free",
+    price: 0,
+    priceLabel: "무료",
+    description: "코딩의 첫걸음을 무료로 시작하세요.",
+    features: [
+      "기본 트랙 전체 수강",
+      "일일 코딩 챌린지 참여",
+      "AI 튜터 하루 5회 질문",
+      "커뮤니티 프로젝트 열람",
+      "기본 배지 수집",
+      "학습 진도 추적",
+    ],
+    highlighted: false,
+    cta: "무료로 시작하기",
+  },
+  {
+    id: SubscriptionPlan.Pro,
+    name: "Pro",
+    price: 9900,
+    priceLabel: "₩9,900/월",
+    description: "프리미엄 콘텐츠와 무제한 AI 튜터로 빠르게 성장하세요.",
+    features: [
+      "모든 트랙 & 프리미엄 레슨 수강",
+      "AI 튜터 무제한 질문",
+      "RPG 배틀 모드 잠금 해제",
+      "프로젝트 코드 리뷰 (월 5회)",
+      "수료 인증서 발급",
+      "전용 배지 & 칭호",
+      "광고 없는 학습 환경",
+      "우선 기술 지원",
+    ],
+    highlighted: true,
+    cta: "Pro 시작하기",
+  },
+  {
+    id: SubscriptionPlan.Team,
+    name: "Team",
+    price: 29900,
+    priceLabel: "₩29,900/월",
+    description: "팀 전체의 코딩 역량을 체계적으로 성장시키세요.",
+    features: [
+      "Pro 플랜의 모든 기능 포함",
+      "팀 대시보드 & 관리자 패널",
+      "팀원 학습 진도 분석 리포트",
+      "팀 전용 학습 트랙 커스터마이징",
+      "팀 코딩 챌린지 & 리더보드",
+      "프로젝트 코드 리뷰 무제한",
+      "전용 슬랙/디스코드 채널 지원",
+      "기업 맞춤 인보이스 발행",
+      "최대 50명 팀원 초대",
+      "SSO(Single Sign-On) 지원",
+    ],
+    highlighted: false,
+    cta: "팀 플랜 시작하기",
+  },
+];
